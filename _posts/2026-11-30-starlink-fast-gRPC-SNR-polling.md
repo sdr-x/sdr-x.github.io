@@ -40,6 +40,14 @@ https://github.com/JiaoXianjun/starlink
 
 A demonstration video of the program is also available.
 
+<video controls preload="metadata" playsinline
+       style="width: 100%; max-width: 900px; height: auto;">
+  <source src="/media/starlink-ut-SNR-polling-1-worker-1GEther.mp4"
+          type="video/mp4">
+  Your browser does not support HTML5 video.
+  <a href="/media/starlink-ut-SNR-polling-1-worker-1GEther.mp4">Download the video</a>.
+</video>
+
 [starlink-ut-SNR-polling-1-worker-1GEther.mp4](../media/starlink-ut-SNR-polling-1-worker-1GEther.mp4)
 
 In this blog post, I use the program dishy_monitor's SNR-focused mode (--mode snr) to achieve extremely fast SNR polling.
