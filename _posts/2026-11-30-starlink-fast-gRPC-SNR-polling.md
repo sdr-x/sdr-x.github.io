@@ -50,10 +50,10 @@ A demonstration video of the program is also available.
 
 [starlink-ut-SNR-polling-1-worker-1GEther.mp4](../media/starlink-ut-SNR-polling-1-worker-1GEther.mp4)
 
-In this blog post, I use the program dishy_monitor's SNR-focused mode (--mode snr) to achieve extremely fast SNR polling.
+In this blog post, I use the program dishy_monitor's SNR-focused mode (`--mode snr`) to achieve extremely fast SNR polling.
 
 The principle is simple: the host calls the Starlink terminal's gRPC services as frequently as possible. 
-Multiple workers can also be used in parallel (--snr-workers 10), creating multiple gRPC connections to increase the polling rate.
+Multiple workers can also be used in parallel (`--snr-workers 10`), creating multiple gRPC connections to increase the polling rate.
 
 Because the Starlink terminal's gRPC get_status response does not provide a timestamp, the program uses the host's local Linux clock to timestamp each measurement.
 
