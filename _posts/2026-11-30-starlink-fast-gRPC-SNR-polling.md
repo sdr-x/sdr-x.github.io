@@ -40,7 +40,7 @@ https://github.com/JiaoXianjun/starlink
 
 A demonstration video of the program is also available.
 
-![](../media/starlink-ut-SNR-polling-1-worker-1GEther.mp4)
+[starlink-ut-SNR-polling-1-worker-1GEther.mp4](../media/starlink-ut-SNR-polling-1-worker-1GEther.mp4)
 
 In this blog post, I use the program dishy_monitor's SNR-focused mode (--mode snr) to achieve extremely fast SNR polling.
 
