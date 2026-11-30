@@ -60,10 +60,14 @@ Because the Starlink terminal's gRPC get_status response does not provide a time
 It records the local Linux time right before the gRPC request is sent and the local Linux time after the response is received from the Starlink terminal. 
 The average of these two timestamps is used as the estimated timestamp of that polling measurement.
 
+Single worker case (Over 1Gbps Ethernet):
+
 With a single worker using a 1 Gbps Ethernet connection to poll the Starlink terminal, the distribution of time intervals between consecutive measurements is as follows.
 Many polling intervals fall around 60, 80, and 100 ms, with occasional intervals shorter than 10 ms.
 
 ![](../media/starlink-gRPC-polling-1-worker-1GEther-ts-diff-dist.png)
+
+10 worker case (Over Wi-Fi):
 
 I then connected to the Starlink terminal through an old ALFA Network Wi-Fi adapter using a Realtek RTL8180/8187 chipset. This was one of the simplest 
 Linux-driver-based Wi-Fi adapters I found and studied during the early development of openwifi. I increased the polling configuration to 10 parallel workers.
