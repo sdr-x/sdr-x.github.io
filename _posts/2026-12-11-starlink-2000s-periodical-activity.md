@@ -1,7 +1,7 @@
 ---
 date: 2026-12-11 02:13:00
 layout: post
-title: "What Is Starlink Doing Every 2,000 Seconds?"
+title: "What Is Starlink Doing Every 2,000 Seconds? (25-hour monitoring without obstruction)"
 thread: 2026121145
 categories: starlink
 tags:  Starlink SpaceX Satellite Terminal SNR gRPC Signal-to-Noise-Ratio Beam-Switch Satellite-Switch
